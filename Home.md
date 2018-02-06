@@ -2,6 +2,5 @@
 
 ## Getting started
 1. Install Eclipse Oxygen 2 Modeling Tools (http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/oxygen2 )
-2. Install eMoflon Core (TODO )
-3. Fetch minimal example as follows:
-   * Switch to Project Explorer View -> Right-click -> Import -> Team Project Set -> URL: https://raw.githubusercontent.com/eMoflon/emoflon-examples/master/emoflon-core/psf/basicEmfExample.psf
+2. Install eMoflon Core (http://emoflon.org/emoflon-core/org.moflon.core.releng.updatesite/)
+3. Download an example from the [eMoflon Core Examples](https://github.com/eMoflon/emoflon-core-examples) repository (see [README.md](https://github.com/eMoflon/emoflon-core-examples/blob/master/README.md) for details).
